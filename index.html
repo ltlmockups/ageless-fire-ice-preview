@@ -473,7 +473,8 @@ em.i{font-style:italic;color:var(--teal-ink)}
     window.dataLayer.push(data);
   });
   // load the clinic's Tag Manager after the first interaction (keeps the page fast)
-  var loaded=false;function gtm(){if(loaded)return;loaded=true;
+  // team preview copy: never load the clinic's Tag Manager here, so preview visits stay out of their analytics
+  var loaded=/\.github\.io$/.test(location.hostname);function gtm(){if(loaded)return;loaded=true;
     window.dataLayer.push({'gtm.start':Date.now(),event:'gtm.js'});
     var s=d.createElement('script');s.async=true;s.src='https://www.googletagmanager.com/gtm.js?id=GTM-W9KRV264';d.head.appendChild(s);}
   ['pointerdown','keydown','scroll','touchstart'].forEach(function(t){window.addEventListener(t,gtm,{once:true,passive:true});});
