@@ -235,7 +235,7 @@ em.i{font-style:italic;color:var(--teal-ink)}
       <img src="img/mark-88.png?v=1127c" width="88" height="82" alt="">
       <span>Ageless Living<small>Kelowna</small></span>
     </a>
-    <a class="btn btn-primary" href="https://agelessliving.inputhealth.com/ebooking" data-book="header">Book now</a>
+    <a class="btn btn-primary" href="https://www.agelessliving.com/contact?clinic=kelowna#enquiry" data-book="header">Book now</a>
   </div>
 </header>
 
@@ -258,7 +258,7 @@ em.i{font-style:italic;color:var(--teal-ink)}
           <span><b>5.0</b> on Google · 83 reviews of our Kelowna clinic</span>
         </a>
         <div class="cta-row" id="hero-cta">
-          <a class="btn btn-primary" href="https://agelessliving.inputhealth.com/ebooking" data-book="hero">Book in Kelowna</a>
+          <a class="btn btn-primary" href="https://www.agelessliving.com/contact?clinic=kelowna#enquiry" data-book="hero">Book in Kelowna</a>
           <a class="btn btn-ghost" href="tel:+17787609827" data-call="hero">
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></svg>
             (778) 760-9827</a>
@@ -310,8 +310,8 @@ em.i{font-style:italic;color:var(--teal-ink)}
           <span class="now"><sup>$</sup>179</span>
           <span class="was">Valued at <s>$250</s></span>
         </div>
-        <a class="btn btn-primary" href="https://agelessliving.inputhealth.com/ebooking" data-book="offer">Book now</a>
-        <p class="note">When booking, choose “The Fire and Ice Winter Facial Special” · Kelowna clinic</p>
+        <a class="btn btn-primary" href="https://www.agelessliving.com/contact?clinic=kelowna#enquiry" data-book="offer">Book now</a>
+        <p class="note">In the enquiry form, mention “The Fire and Ice Winter Facial Special” · Kelowna clinic</p>
       </div>
     </div>
   </section>
@@ -379,7 +379,7 @@ em.i{font-style:italic;color:var(--teal-ink)}
           <span><b>5.0</b> on Google · 83 reviews</span>
         </a>
         <div class="cta-row">
-          <a class="btn btn-dark" href="https://agelessliving.inputhealth.com/ebooking" data-book="where">Book in Kelowna</a>
+          <a class="btn btn-dark" href="https://www.agelessliving.com/contact?clinic=kelowna#enquiry" data-book="where">Book in Kelowna</a>
         </div>
       </div>
     </div>
@@ -412,7 +412,7 @@ em.i{font-style:italic;color:var(--teal-ink)}
         </details>
         <details>
           <summary>How do I book it?</summary>
-          <p>Tap any Book button. In the booking system, choose “The Fire and Ice Winter Facial Special” at our Kelowna clinic, then pick a time that suits you.</p>
+          <p>Tap any Book button to send an enquiry to our Kelowna clinic (the form opens with Kelowna already selected). Choose Skin Rejuvenation as the reason and mention “The Fire and Ice Winter Facial Special” in your message.</p>
         </details>
         <details>
           <summary>Do I need a consultation first?</summary>
@@ -435,7 +435,7 @@ em.i{font-style:italic;color:var(--teal-ink)}
 
 <div class="bar" id="bar" aria-hidden="true">
   <div><b>$179</b><span>Fire &amp; Ice Facial</span></div>
-  <a class="btn btn-primary" href="https://agelessliving.inputhealth.com/ebooking" data-book="sticky" tabindex="-1">Book now</a>
+  <a class="btn btn-primary" href="https://www.agelessliving.com/contact?clinic=kelowna#enquiry" data-book="sticky" tabindex="-1">Book now</a>
 </div>
 
 <script>
@@ -462,7 +462,7 @@ em.i{font-style:italic;color:var(--teal-ink)}
     var a=e.target.closest('a[data-book],a[data-call],a[data-shop]');if(!a)return;
     var ev=a.dataset.book?'book_click':a.dataset.call?'call_click':'shop_click';
     var data={event:ev,cta_location:a.dataset.book||a.dataset.call||a.dataset.shop,page:'fire-ice-facial-kelowna'};
-    // Booking leaves this site in the same tab: hold the visit for a moment so the click is recorded first.
+    // The enquiry form opens in the same tab: hold the visit for a moment so the click is recorded first.
     // Never for new-tab, modified or middle clicks, and never longer than 800 ms.
     var sameTab=a.dataset.book&&!a.target&&e.button===0&&!e.metaKey&&!e.ctrlKey&&!e.shiftKey&&!e.altKey;
     if(sameTab){
